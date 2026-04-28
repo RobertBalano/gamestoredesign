@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white font-sans">
+
+  <!-- Top Bar -->
+  <div class="flex justify-between items-center px-6 py-4">
+    <!-- Left: Profile Pic & Library -->
+    <div class="flex gap-4">
+      <button class="bg-green-500 text-white px-4 py-2 rounded-full font-semibold">Profile Picture</button>
+      <a href="LIBRARY.html">
+        <button class="bg-green-500 text-white px-4 py-2 rounded-full font-semibold">Library</button>
+      </a>
+    </div>
+    
+    <!-- Right: Back Button -->
+    <a href="games.html">
+      <img src="arrow_back.png" alt="Back" class="w-8 h-8">
+    </a>
+  </div>
+
+  <!-- Search Bar -->
+  <div class="px-6 mt-4">
+    <input 
+      id="searchInput"
+      type="text" 
+      placeholder="Search..." 
+      class="w-full bg-green-500 text-black px-4 py-2 rounded-full placeholder-black font-semibold"
+    >
+  </div>
+
+  <!-- Four-Section Grid -->
+  <div class="grid grid-cols-2 gap-8 px-6 py-8">
+    
+    <!-- Top Left: Popular Tags -->
+    <div>
+      <h2 class="text-green-500 font-semibold text-lg mb-2">POPULAR TAGS:</h2>
+      <p class="text-white">Shooter / Horror</p>
+      <p class="text-white">Simulation / Fantasy</p>
+      <p class="text-white">Action / Adventure</p>
+    </div>
+
+    <!-- Top Right: Games on Sale -->
+    <div>
+      <h2 class="text-green-500 font-semibold text-lg mb-2">GAMES ON SALE:</h2>
+      <p class="text-white">There's currently no games on sale</p>
+    </div>
+
+    <!-- Bottom Left: Top Sellers -->
+    <div>
+      <h2 class="text-green-500 font-semibold text-lg mb-2">TOP SELLERS:</h2>
+      <ol class="list-decimal list-inside text-white space-y-1">
+        <li>Stardew Valley</li>
+        <li>Terraria</li>
+        <li>Papers, Please</li>
+        <li>Hollow Knight</li>
+        <li>Disco Elysium</li>
+      </ol>
+    </div>
+
+    <!-- Bottom Right: Popular Free Games -->
+    <div>
+      <h2 class="text-green-500 font-semibold text-lg mb-2">POPULAR FREE GAMES:</h2>
+      <ul class="list-disc list-inside text-white space-y-1">
+        <li>Doki Doki Literature</li>
+        <li>Goat Simulator</li>
+        <li>Banana</li>
+        <li>Vampire Survivors</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- JavaScript to handle Enter key in search input -->
+  <script>
+    const searchInput = document.getElementById('searchInput');
+    searchInput.addEventListener('keydown', function(event) {
+      if (event.key === 'Enter') {
+        event.preventDefault(); // Prevents page reload
+        console.log("Search submitted:", searchInput.value);
+        // Optional: Add search functionality here
+      }
+    });
+  </script>
+
+</body>
+</html>
